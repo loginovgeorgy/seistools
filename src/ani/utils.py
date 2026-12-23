@@ -237,7 +237,7 @@ def thomsen_to_cij(vp_0=2., vs_0=1., epsilon=0., delta=0., gamma=0., rho=1.):
     return c_ij
 
 
-def thomsen_to_cij_gpn(vp_0=2., vs_0=1., epsilon=0., delta=0., gamma=0., rho=1.):
+def thomsen_to_cij_alt(vp_0=2., vs_0=1., epsilon=0., delta=0., gamma=0., rho=1.):
     # % % Calculate  the stiffnesses
     # [Vp0, Vs0, epsilon, delta, gamma]
     # c33 = Ani(1) ^ 2; c11 = c33 * (1 + 2 * Ani(3));
